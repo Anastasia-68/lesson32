@@ -1,0 +1,57 @@
+body {
+    background-color: #0f172a;
+    color: white;
+    font-family: sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.search-section { text-align: center; padding: 50px; }
+
+input {
+    padding: 15px;
+    width: 400px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}
+
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    width: 90%;
+}
+
+.movie-card {
+    background: #1e293b;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.movie-card:hover { transform: scale(1.05); }
+
+.movie-card img { width: 100%; border-radius: 5px; }
+
+.movie-full-view {
+    display: flex;
+    padding: 50px;
+    gap: 40px;
+    max-width: 1000px;
+}
+
+.info-side { max-width: 600px; }
+
+.back-btn {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
